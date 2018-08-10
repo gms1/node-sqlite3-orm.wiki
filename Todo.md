@@ -16,8 +16,6 @@ recommendations:
   * SET DEFAULT
   * CASCADE
 
-## support for descending index columns
-
 ## support for sqlite3 expressions for @field and @index decorators
 
 ## implement a @view decorator (?)
