@@ -20,8 +20,6 @@ recommendations:
 
 ## implement a @view decorator (?)
 
-## add support for user provided serialize/deserialize functions for @field decorators
-
 ## query builder
 
 ## what else (?)
