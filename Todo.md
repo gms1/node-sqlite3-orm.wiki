@@ -16,10 +16,12 @@ recommendations:
   * SET DEFAULT
   * CASCADE
 
-## support for sqlite3 expressions for @field and @index decorators
+## readonly properties to support  sqlite3 expressions for @field and @index decorators
 
-## implement a @view decorator (?)
+## grouping of properties into nested model
 
-## query builder
+## improve query filter syntax (?)
+
+## @view decorator (?)
 
 ## what else (?)
